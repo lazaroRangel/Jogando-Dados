@@ -1,0 +1,65 @@
+* {
+   
+font-family: Indie Flower, cursive;
+color: white;
+}
+body {
+  background: #EEAECA;
+  background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  font-family: Indie Flower, cursive;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+.container {
+ width: 70%;
+ margin: auto;
+ text-align: center;
+}
+.dice{
+    display: inline-block;
+    text-align: center;
+}
+h1{
+    margin: 30px;
+    font-family:"Lobster", cursive;
+    text-shadow: 4px 0 #020024;
+    font-size: 8rem;
+    color: white;
+}
+h2{
+    font-size: 2rem;
+    color: white;
+}
+img{
+    width: 150px;
+   }
+   footer{margin-top: 5%;
+    text-align: center;
+
+   }
+    a{
+     text-decoration: none;
+     color: white;
+    }
+    button {
+  margin-top: 30px;            /* Espaço de 30px acima do botão */
+  padding: 12px 24px;          /* Espaçamento interno: 12px em cima/baixo e 24px nas laterais */
+  font-size: 1.2rem;           /* Tamanho da fonte (1.2 vezes o tamanho base do navegador) */
+  font-family: 'Indie Flower', cursive; /* Define a fonte usada no botão */
+  background: #6a11cb;         /* Cor de fundo inicial (fallback se o gradiente não funcionar) */
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%); 
+                               /* Fundo em gradiente (vai de roxo → azul, na horizontal) */
+  color: white;                /* Cor do texto do botão */
+  border: none;                /* Remove qualquer borda padrão do navegador */
+  border-radius: 12px;         /* Deixa os cantos arredondados (12px de raio) */
+  cursor: pointer;             /* Troca o cursor para a mãozinha ao passar em cima */
+  transition: 0.3s ease;       /* Faz animações suaves (como hover) durarem 0.3 segundos */
+  display: block;      /* Faz o botão ocupar uma "linha inteira" */
+ margin: 30px auto;   /* auto nas laterais centraliza horizontalmente */
+}
+button:hover {
+  transform: scale(1.05); /* Aumenta o botão em 5% (dá o efeito de "crescer" levemente) */
+  background: linear-gradient(90deg, #2575fc 0%, #6a11cb 100%); 
+  /* Inverte as cores do gradiente: começa no azul (#2575fc) e termina no roxo (#6a11cb) */
+}
